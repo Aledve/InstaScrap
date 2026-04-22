@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+env/
+__pycache__/
+
+# Variables de entorno y credenciales
+.env
+
+# Sesiones de navegador (¡CRÍTICO!)
+browser_session/
+
+# Carpetas de descargas dinámicas
+descargas_*/
+*_multimedia/
+*_playwright/
+
+# Capturas de error temporales
+*.png
+*.jpg
